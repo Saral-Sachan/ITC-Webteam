@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ITC — Institute Technical Council, IIT Bombay</title>
+<link rel="stylesheet" href="styles.css"
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" onclick="showPage('home')">ITC<span>.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+    <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+    <li><a onclick="showPage('events')" id="nav-events">Events</a></li>
+    <li><a onclick="showPage('team')" id="nav-team">Team</a></li>
+    <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="showPage('contact')">Get in Touch →</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a onclick="showPage('home');toggleMenu()">Home</a>
+  <a onclick="showPage('about');toggleMenu()">About</a>
+  <a onclick="showPage('events');toggleMenu()">Events</a>
+  <a onclick="showPage('team');toggleMenu()">Team</a>
+  <a onclick="showPage('contact');toggleMenu()">Contact</a>
+</div>
+
+<!-- ════ HOME ════ -->
+<div class="page active" id="page-home">
+  <section id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Institute Technical Council · IIT Bombay</div>
+      <h1 class="hero-h1">
+        <span class="block">Where ideas</span>
+        <span class="block accent-line">become reality.</span>
+      </h1>
+      <p class="hero-sub">
+        The apex body for all technical activities at IIT Bombay — driving innovation, fostering collaboration, and building the next generation of problem-solvers.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('events')">Explore Events →</button>
+        <button class="btn-outline" onclick="showPage('about')">Learn More</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">30<span>+</span></div>
+          <div class="stat-label">Technical Clubs</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">10k<span>+</span></div>
+          <div class="stat-label">Students Engaged</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">50<span>+</span></div>
+          <div class="stat-label">Events per Year</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">6<span>+</span></div>
+          <div class="stat-label">iGEM Golds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLUBS STRIP -->
+  <div class="clubs-bg">
+    <p class="clubs-label">Technical Clubs & Bodies</p>
+    <div class="clubs-scroll">
+      <div class="club-chip">🛩 Aeromodelling Club</div>
+      <div class="club-chip">🤖 Robotics Club</div>
+      <div class="club-chip">💻 Web & Coding Club</div>
+      <div class="club-chip">🧬 iGEM IITB</div>
+      <div class="club-chip">🎮 Electronic Hobbyists Club</div>
+      <div class="club-chip">📡 Amateur Radio Club</div>
+      <div class="club-chip">🔭 Astronomy Club</div>
+      <div class="club-chip">⚙️ Mechanical & Aero Club</div>
+      <div class="club-chip">🚀 Space Technology Club</div>
+      <div class="club-chip">🧠 AI/ML Club</div>
+      <div class="club-chip">🔬 Science Club</div>
+      <div class="club-chip">📐 Design Club</div>
+    </div>
+  </div>
+
+  <!-- WHY ITC -->
+  <section class="section">
+    <div class="pill">Why ITC</div>
+    <div class="sec-head">
+      <h2 class="sec-h2">The 'T' in IIT Bombay<br/>starts here.</h2>
+      <p class="sec-sub">We power every dimension of technical culture on campus — from late-night hackathons to international competitions.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem">
+      <div class="about-card reveal">
+        <div class="about-card-icon">🏆</div>
+        <h3>Competitions</h3>
+        <p>From Inter-IIT Tech Meet to international olympiads, we prepare and send teams representing the best of IITB.</p>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-card-icon">🛠</div>
+        <h3>Projects & Labs</h3>
+        <p>Tinkering labs, maker spaces, and mentored projects let you build real things from semester one.</p>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-card-icon">📚</div>
+        <h3>Learning Programs</h3>
+        <p>ITSP, Seasons of Code, and LearnerSpace connect juniors with senior mentors across every domain.</p>
+      </div>
+      <div class="about-card reveal">
+        <div class="about-card-icon">🌐</div>
+        <h3>Innovation Ecosystem</h3>
+        <p>A network of student tech teams, portals, and resources that turns raw curiosity into world-class projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="div"/>
+
+  <!-- CTA BAND -->
+  <section class="section" style="text-align:center">
+    <h2 class="sec-h2" style="margin-bottom:1rem">Ready to build something?</h2>
+    <p class="sec-sub" style="margin: 0 auto 2rem">No formal entry required — just show up, participate, and make your mark.</p>
+    <button class="btn-primary" onclick="showPage('contact')">Connect with ITC →</button>
+  </section>
+
+  <footer>
+    <div class="f-logo">ITC<span>.</span></div>
+    <p>© 2026 Institute Technical Council, IIT Bombay</p>
+    <div class="f-links">
+      <a href="https://tech-iitb.org" target="_blank">Website</a>
+      <a href="mailto:gsectech.iitb@gmail.com">Email</a>
+    </div>
+  </footer>
+</div>
+
+<!-- ════ ABOUT ════ -->
+<div class="page" id="page-about">
+  <section class="section" style="padding-top:9rem">
+    <div class="pill">About ITC</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="sec-h2" style="margin-bottom:1.5rem">Fostering innovation &amp;<br/>technical growth.</h2>
+        <p class="about-mission">
+          The <strong>Institute Technical Council</strong> is the apex student body overseeing all technical activities at IIT Bombay. We are the umbrella under which over 30 clubs, tech teams, and interest groups thrive — united by a shared love of making things.
+        </p>
+        <p style="color:var(--muted);line-height:1.75;font-size:.95rem;margin-bottom:1.5rem">
+          ITC's mandate is to cultivate a culture where every student — regardless of branch or background — finds a home in the technical ecosystem. Our programs span mentorship, competitions, workshops, maker-spaces, and student-led research teams.
+        </p>
+        <p style="color:var(--muted);line-height:1.75;font-size:.95rem">
+          We believe that the best learning happens when students are given autonomy, resources, and a community. That's the ITC promise.
+        </p>
+      </div>
+      <div class="about-right">
+        <div class="about-card reveal">
+          <div class="about-card-icon">🎯</div>
+          <h3>Our Mission</h3>
+          <p>To make IIT Bombay the most vibrant technical campus in India by empowering students to explore, experiment, and excel in every field of technology.</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="about-card-icon">🔗</div>
+          <h3>Our Structure</h3>
+          <p>Led by elected General Secretaries and Conveners, ITC operates through a network of club heads, managers, and a dedicated web & outreach team.</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="about-card-icon">🌍</div>
+          <h3>Our Impact</h3>
+          <p>Gold at iGEM Grand Jamboree. Top ranks at Inter-IIT. Publications in international journals. Alumni who built India's leading drone companies.</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="about-card-icon">🚪</div>
+          <h3>How to Join</h3>
+          <p>There's no formal entry. Walk into any club activity, participate, and you're already part of the community. Recruitments happen every academic year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="clubs-bg">
+    <p class="clubs-label">Our Key Initiatives</p>
+    <div class="clubs-scroll">
+      <div class="club-chip">🌱 ITSP — Tech Summer Projects</div>
+      <div class="club-chip">💻 Seasons of Code</div>
+      <div class="club-chip">📖 LearnerSpace</div>
+      <div class="club-chip">🏠 Inter-Hostel Tech GC</div>
+      <div class="club-chip">🤝 SOS — Seasons of Science</div>
+      <div class="club-chip">🔐 SSO Portal</div>
+      <div class="club-chip">📜 Certificates Portal</div>
+      <div class="club-chip">🗓 GC Platform</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="f-logo">ITC<span>.</span></div>
+    <p>© 2026 Institute Technical Council, IIT Bombay</p>
+    <div class="f-links">
+      <a href="https://tech-iitb.org" target="_blank">Website</a>
+      <a href="mailto:gsectech.iitb@gmail.com">Email</a>
+    </div>
+  </footer>
+</div>
+
+<!-- ════ EVENTS ════ -->
+<div class="page" id="page-events">
+  <section class="section" style="padding-top:9rem">
+    <div class="pill">Events</div>
+    <div class="sec-head">
+      <h2 class="sec-h2">Where the campus<br/>comes alive.</h2>
+      <p class="sec-sub">From flagship fests to intimate workshops — there's always something happening at ITC.</p>
+    </div>
+
+    <h3 class="team-section-title" style="margin-top:0">Upcoming Events</h3>
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#0f0f20,#1a1040)">🚀</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-upcoming">Upcoming</span>
+            <span class="event-date">April 20, 2026</span>
+          </div>
+          <h3>Techfest 2026</h3>
+          <p>Asia's largest science and technology festival — three days of competitions, exhibitions, and international delegates.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#0f1a10,#0a2510)">🌿</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-upcoming">Upcoming</span>
+            <span class="event-date">May 5, 2026</span>
+          </div>
+          <h3>Seasons of Code — 2026</h3>
+          <p>IITB's flagship coding mentorship programme pairs students with senior peers for 2-month open-source projects.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#1a0f1a,#250a20)">🤖</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-upcoming">Upcoming</span>
+            <span class="event-date">June 12, 2026</span>
+          </div>
+          <h3>Inter-Hostel Robotics GC</h3>
+          <p>The General Championship where hostels compete head-to-head in themed robotics challenges designed by IITB Robotics Club.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="team-section-title">Past Events</h3>
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#101010,#1e1e1e)">🧬</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-past">Past</span>
+            <span class="event-date">Oct 23–26, 2024</span>
+          </div>
+          <h3>iGEM Grand Jamboree 2024</h3>
+          <p>IITB's iGEM team won gold at the Grand Jamboree in Paris — the first-ever gold for IIT Bombay at the competition.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#101010,#1e1e1e)">⚓</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-past">Past</span>
+            <span class="event-date">March 2024</span>
+          </div>
+          <h3>American Society of Naval Engineers</h3>
+          <p>ITC's naval tech team placed 4th overall & 1st in Technical Design Report, published in ASNE's journal.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#101010,#1e1e1e)">🏛</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-past">Past</span>
+            <span class="event-date">Jan 2025</span>
+          </div>
+          <h3>Inter-IIT Tech Meet 13.0</h3>
+          <p>IITB's contingent competed across 25+ problem statements spanning AI, hardware, software, and design.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#101010,#1e1e1e)">🔬</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-past">Past</span>
+            <span class="event-date">Nov 2024</span>
+          </div>
+          <h3>Tech R&D Expo 2024</h3>
+          <p>Annual showcase of student-led research and development projects, open to the entire IITB community and alumni.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#101010,#1e1e1e)">🌏</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-past">Past</span>
+            <span class="event-date">Aug 2024</span>
+          </div>
+          <h3>University of Adelaide Presentation</h3>
+          <p>An IITB student team was honoured to present their research findings at the University of Adelaide, Australia.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-banner" style="background:linear-gradient(135deg,#101010,#1e1e1e)">💡</div>
+        <div class="event-body">
+          <div class="event-meta">
+            <span class="event-tag tag-past">Past</span>
+            <span class="event-date">Dec 2024</span>
+          </div>
+          <h3>ITSP Finale 2024</h3>
+          <p>Institute Technical Summer Projects wrapped up with students presenting 50+ projects built under senior mentorship.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-logo">ITC<span>.</span></div>
+    <p>© 2026 Institute Technical Council, IIT Bombay</p>
+    <div class="f-links">
+      <a href="https://tech-iitb.org" target="_blank">Website</a>
+      <a href="mailto:gsectech.iitb@gmail.com">Email</a>
+    </div>
+  </footer>
+</div>
+
+<!-- ════ TEAM ════ -->
+<div class="page" id="page-team">
+  <section class="section" style="padding-top:9rem">
+    <div class="pill">Meet the Team</div>
+    <div class="sec-head">
+      <h2 class="sec-h2">The people powering<br/>ITC.</h2>
+      <p class="sec-sub">Elected leaders, club heads, and managers — a passionate team committed to the technical culture of IITB.</p>
+    </div>
+
+    <h3 class="team-section-title">ITC Cabinet</h3>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(91,108,255,.15);border-color:rgba(91,108,255,.3);color:var(--accent)">AS</div>
+        <h4>Arjun Sharma</h4>
+        <div class="role">General Secretary, Tech</div>
+        <div class="dept">ITC Cabinet</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(255,91,108,.1);border-color:rgba(255,91,108,.25);color:var(--accent2)">PP</div>
+        <h4>Priya Patel</h4>
+        <div class="role">Deputy Gen. Secretary</div>
+        <div class="dept">ITC Cabinet</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(255,193,77,.1);border-color:rgba(255,193,77,.25);color:var(--gold)">RK</div>
+        <h4>Rohan Kumar</h4>
+        <div class="role">Web Convener</div>
+        <div class="dept">ITC Cabinet</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(91,108,255,.15);border-color:rgba(91,108,255,.3);color:var(--accent)">SM</div>
+        <h4>Sneha Mehta</h4>
+        <div class="role">Events Convener</div>
+        <div class="dept">ITC Cabinet</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(255,91,108,.1);border-color:rgba(255,91,108,.25);color:var(--accent2)">VR</div>
+        <h4>Vikram Rao</h4>
+        <div class="role">Outreach Convener</div>
+        <div class="dept">ITC Cabinet</div>
+      </div>
+    </div>
+
+    <h3 class="team-section-title">Club Managers</h3>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">AN</div>
+        <h4>Aditya Nair</h4>
+        <div class="role">Manager</div>
+        <div class="dept">Robotics Club</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">TG</div>
+        <h4>Tanvi Gupta</h4>
+        <div class="role">Manager</div>
+        <div class="dept">Web & Coding Club</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">KS</div>
+        <h4>Karan Shah</h4>
+        <div class="role">Manager</div>
+        <div class="dept">Aeromodelling Club</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">NV</div>
+        <h4>Nisha Verma</h4>
+        <div class="role">Manager</div>
+        <div class="dept">iGEM IITB</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">SC</div>
+        <h4>Siddharth Choudhary</h4>
+        <div class="role">Manager</div>
+        <div class="dept">Astronomy Club</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">MI</div>
+        <h4>Meera Iyer</h4>
+        <div class="role">Manager</div>
+        <div class="dept">AI/ML Club</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">HB</div>
+        <h4>Harsh Bhatnagar</h4>
+        <div class="role">Manager</div>
+        <div class="dept">Electronics Club</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(136,134,168,.1);border-color:rgba(136,134,168,.2);color:var(--muted)">LA</div>
+        <h4>Lakshmi Anand</h4>
+        <div class="role">Manager</div>
+        <div class="dept">Space Tech Club</div>
+      </div>
+    </div>
+
+    <h3 class="team-section-title">Web Team</h3>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(91,108,255,.15);border-color:rgba(91,108,255,.3);color:var(--accent)">DM</div>
+        <h4>Dev Malhotra</h4>
+        <div class="role">Web Lead</div>
+        <div class="dept">ITC Web Team</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(91,108,255,.15);border-color:rgba(91,108,255,.3);color:var(--accent)">FJ</div>
+        <h4>Fatima Joshi</h4>
+        <div class="role">Frontend Developer</div>
+        <div class="dept">ITC Web Team</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(91,108,255,.15);border-color:rgba(91,108,255,.3);color:var(--accent)">RT</div>
+        <h4>Rahul Trivedi</h4>
+        <div class="role">Backend Developer</div>
+        <div class="dept">ITC Web Team</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="avatar" style="background:rgba(91,108,255,.15);border-color:rgba(91,108,255,.3);color:var(--accent)">PD</div>
+        <h4>Pooja Desai</h4>
+        <div class="role">UI/UX Designer</div>
+        <div class="dept">ITC Web Team</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-logo">ITC<span>.</span></div>
+    <p>© 2026 Institute Technical Council, IIT Bombay</p>
+    <div class="f-links">
+      <a href="https://tech-iitb.org" target="_blank">Website</a>
+      <a href="mailto:gsectech.iitb@gmail.com">Email</a>
+    </div>
+  </footer>
+</div>
+
+<!-- ════ CONTACT ════ -->
+<div class="page" id="page-contact">
+  <section class="section" style="padding-top:9rem">
+    <div class="pill">Contact</div>
+    <div class="sec-head">
+      <h2 class="sec-h2">Let's talk<br/>technology.</h2>
+      <p class="sec-sub">Have a question, collaboration idea, or just want to know more? We'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <p>Student Activity Center, IIT Bombay<br/>Powai, Mumbai — 400076</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <h4>Email</h4>
+            <p>gsectech.iitb@gmail.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 90118 22769</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div>
+            <h4>Online</h4>
+            <p>tech-iitb.org<br/>itc.gymkhana.iitb.ac.in</p>
+          </div>
+        </div>
+
+        <div style="margin-top:1rem;padding:1.5rem;background:var(--card);border:1px solid var(--border);border-radius:var(--rl)">
+          <p style="font-size:.85rem;color:var(--muted);line-height:1.7">
+            <strong style="color:var(--text);font-weight:500">No formal process to join.</strong><br/>
+            Walk into any club activity, participate, and you're one of us. Convener & manager recruitments happen every academic year.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <h3 style="font-family:var(--font-head);font-size:1.3rem;font-weight:700;margin-bottom:1.75rem">Send us a message</h3>
+        <div id="formWrap">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Arjun" id="fname"/>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Sharma" id="lname"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="you@iitb.ac.in" id="email"/>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Collaboration / Query / Feedback" id="subject"/>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us what's on your mind..." id="message"></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">Send Message →</button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          ✓ Message sent! We'll get back to you soon.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-logo">ITC<span>.</span></div>
+    <p>© 2026 Institute Technical Council, IIT Bombay</p>
+    <div class="f-links">
+      <a href="https://tech-iitb.org" target="_blank">Website</a>
+      <a href="mailto:gsectech.iitb@gmail.com">Email</a>
+    </div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
